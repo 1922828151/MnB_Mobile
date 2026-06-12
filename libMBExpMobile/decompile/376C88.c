@@ -1,0 +1,17 @@
+/*
+ * func-name: sub_376C88
+ * func-address: 0x376c88
+ * export-type: decompile
+ * callers: none
+ * callees: 0x351aa0, 0x375ba8
+ */
+
+void __noreturn sub_376C88()
+{
+  _DWORD *v0; // r4
+  int v1; // r5
+
+  *v0 = *(_DWORD *)(v1 + 2856) + 8;
+  sub_375BA8(v0);
+  _cxa_end_cleanup();
+}

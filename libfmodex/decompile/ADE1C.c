@@ -1,0 +1,13 @@
+/*
+ * func-name: sub_ADE1C
+ * func-address: 0xade1c
+ * export-type: decompile
+ * callers: 0x17400, 0x27b20, 0x2ec54, 0x3202c, 0x369cc, 0x37bf8, 0x49ba4, 0x50024, 0xa4af4, 0xa4bbc, 0xa4fec, 0xa52b0, 0xa5d24, 0xaab58
+ * callees: 0x11c90
+ */
+
+int __fastcall sub_ADE1C(int a1)
+{
+  usleep(1000 * a1);
+  return 0;
+}

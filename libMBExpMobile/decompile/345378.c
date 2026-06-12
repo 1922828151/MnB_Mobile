@@ -1,0 +1,39 @@
+/*
+ * func-name: sub_345378
+ * func-address: 0x345378
+ * export-type: decompile
+ * callers: 0x345370, 0x345cc0, 0x345f06
+ * callees: none
+ */
+
+int __fastcall sub_345378(
+        int a1,
+        int a2,
+        int a3,
+        int a4,
+        int a5,
+        int a6,
+        int a7,
+        int a8,
+        int a9,
+        int a10,
+        int a11,
+        int a12,
+        int a13,
+        int a14,
+        int a15,
+        int a16,
+        int a17,
+        int a18,
+        int a19)
+{
+  int v19; // r4
+  unsigned __int8 *v20; // r0
+  int v21; // r3
+
+  v20 = *(unsigned __int8 **)(v19 + 128);
+  v21 = *v20;
+  if ( v21 == 91 )
+    v20 = (unsigned __int8 *)((int (*)(void))loc_345D24)();
+  return sub_345386((int)v20, a2, a3, v21, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19);
+}

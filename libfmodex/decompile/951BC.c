@@ -1,0 +1,23 @@
+/*
+ * func-name: sub_951BC
+ * func-address: 0x951bc
+ * export-type: decompile
+ * callers: 0x9f62c, 0x9f680, 0x9f6d4, 0x9f710, 0x9f76c, 0x9f7b0, 0x9f81c, 0x9f858, 0x9f8ac, 0x9f8f0, 0x9f924, 0x9f968, 0x9f9ac, 0x9f9e8, 0x9fa24, 0x9fa60, 0x9fa9c, 0x9fad0, 0x9fb14, 0x9fb50, 0x9fb88, 0x9fbd0, 0x9fc00, 0x9fc30, 0x9fc78, 0x9fcc0, 0x9fcf4, 0x9fd28, 0x9fd60
+ * callees: none
+ */
+
+int __fastcall sub_951BC(int result, int *a2)
+{
+  int v2; // r3
+
+  v2 = result;
+  if ( !a2 )
+    return 37;
+  if ( result )
+    *a2 = result;
+  else
+    result = 36;
+  if ( v2 )
+    return 0;
+  return result;
+}

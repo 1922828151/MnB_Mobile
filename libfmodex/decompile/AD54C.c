@@ -1,0 +1,20 @@
+/*
+ * func-name: sub_AD54C
+ * func-address: 0xad54c
+ * export-type: decompile
+ * callers: 0xad598
+ * callees: 0xa87e0
+ */
+
+int __fastcall sub_AD54C(int a1)
+{
+  int *v1; // r1
+
+  v1 = *(int **)(a1 + 592);
+  if ( v1 )
+  {
+    sub_A87E0(_data_start[1], v1);
+    *(_DWORD *)(a1 + 592) = 0;
+  }
+  return 0;
+}

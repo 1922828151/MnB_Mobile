@@ -1,0 +1,13 @@
+/*
+ * func-name: memchr
+ * func-address: 0x518bc
+ * export-type: decompile
+ * callers: 0x3410c0, 0x343a88, 0x35cde4, 0x35d0a4, 0x36d154, 0x36d47c, 0x36f450, 0x36ffe8, 0x370e4c, 0x371d4c, 0x372a98, 0x373378, 0x373c38, 0x374580, 0x374f24, 0x386bc0, 0x386ce0, 0x386d78, 0x386e20, 0x386f00, 0x39d880, 0x39e440
+ * callees: none
+ */
+
+// attributes: thunk
+void *memchr(const void *s, int c, size_t n)
+{
+  return __imp_memchr(s, c, n);
+}

@@ -1,0 +1,10 @@
+/*
+ * func-name: calloc
+ * func-address: 0x278d9a8
+ * export-type: disassembly-fallback
+ * callers: 0x339ba0, 0x339e2c, 0x339edc, 0x33c308, 0x33c4e8, 0x33c62c, 0x33cb10, 0x33e060, 0x33f46c, 0x33fd38, 0x34011c, 0x343efc, 0x344510, 0x345068, 0x34c950, 0x34f048, 0x34fe38, 0x3508b0, 0x3512ec
+ * callees: none
+ * fallback-reason: decompile returned None
+ */
+
+278D9A8: IMPORT calloc

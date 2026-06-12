@@ -1,0 +1,12 @@
+/*
+ * func-name: curl_msnprintf
+ * func-address: 0x348d68
+ * export-type: decompile
+ * callers: 0x33a0c0, 0x33d45c, 0x33d4ec, 0x33e528, 0x33e650, 0x340b28, 0x341d88, 0x342232, 0x3436c0, 0x3439ec, 0x34576c, 0x348b78, 0x348d80, 0x34b098, 0x34cbdc, 0x34cc04, 0x34df00, 0x34ff20, 0x3505d4
+ * callees: 0x349c58
+ */
+
+int curl_msnprintf(int a1, int a2, const char *a3, ...)
+{
+  return curl_mvsnprintf(a1, a2, a3);
+}

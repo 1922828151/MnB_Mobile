@@ -1,0 +1,63 @@
+/*
+ * func-name: __gnu_Unwind_Restore_WMMXD
+ * func-address: 0xcba64
+ * export-type: decompile
+ * callers: 0x12be4
+ * callees: none
+ */
+
+_DWORD *__fastcall _gnu_Unwind_Restore_WMMXD(int *a1)
+{
+  int *v5; // r0
+  _DWORD *result; // r0
+
+  _T1 = *a1;
+  v5 = a1 + 2;
+  __asm { LDCL            p1, c0, [R0],#8 }
+  _T1 = *v5;
+  v5 += 2;
+  __asm { LDCL            p1, c1, [R0],#8 }
+  _T1 = *v5;
+  v5 += 2;
+  __asm { LDCL            p1, c2, [R0],#8 }
+  _T1 = *v5;
+  v5 += 2;
+  __asm { LDCL            p1, c3, [R0],#8 }
+  _T1 = *v5;
+  v5 += 2;
+  __asm { LDCL            p1, c4, [R0],#8 }
+  _T1 = *v5;
+  v5 += 2;
+  __asm { LDCL            p1, c5, [R0],#8 }
+  _T1 = *v5;
+  v5 += 2;
+  __asm { LDCL            p1, c6, [R0],#8 }
+  _T1 = *v5;
+  v5 += 2;
+  __asm { LDCL            p1, c7, [R0],#8 }
+  _T1 = *v5;
+  v5 += 2;
+  __asm { LDCL            p1, c8, [R0],#8 }
+  _T1 = *v5;
+  v5 += 2;
+  __asm { LDCL            p1, c9, [R0],#8 }
+  _T1 = *v5;
+  v5 += 2;
+  __asm { LDCL            p1, c10, [R0],#8 }
+  _T1 = *v5;
+  v5 += 2;
+  __asm { LDCL            p1, c11, [R0],#8 }
+  _T1 = *v5;
+  v5 += 2;
+  __asm { LDCL            p1, c12, [R0],#8 }
+  _T1 = *v5;
+  v5 += 2;
+  __asm { LDCL            p1, c13, [R0],#8 }
+  _T1 = *v5;
+  v5 += 2;
+  __asm { LDCL            p1, c14, [R0],#8 }
+  _T1 = *v5;
+  result = v5 + 2;
+  __asm { LDCL            p1, c15, [R0],#8 }
+  return result;
+}

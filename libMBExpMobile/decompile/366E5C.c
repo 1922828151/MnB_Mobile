@@ -1,0 +1,24 @@
+/*
+ * func-name: sub_366E5C
+ * func-address: 0x366e5c
+ * export-type: decompile
+ * callers: none
+ * callees: 0x51e20, 0x3657d8, 0x365814, 0x39f4b4
+ */
+
+_DWORD *__fastcall sub_366E5C(_DWORD *a1, char *a2, int a3)
+{
+  _DWORD v6[5]; // [sp+4h] [bp-14h] BYREF
+
+  a1[1] = a3 != 0;
+  a1[2] = 0;
+  *a1 = off_3D5B40;
+  ((void (*)(void))sub_39F4B4)();
+  *a1 = off_3D5C68;
+  if ( !strcmp(a2, "C") || !strcmp(a2, "POSIX") )
+    return a1;
+  sub_3657D8(v6, a2);
+  sub_39F4B4(a1, v6[0], 0);
+  sub_365814(v6);
+  return a1;
+}

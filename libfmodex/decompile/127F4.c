@@ -1,0 +1,13 @@
+/*
+ * func-name: j___aeabi_uldivmod
+ * func-address: 0x127f4
+ * export-type: decompile
+ * callers: 0x18764, 0x1a6a4, 0x1edac, 0x21194, 0x332c4, 0x33b68, 0x389fc, 0x38bf4, 0x408f0, 0x4b87c, 0x4c528, 0x5d46c, 0x61f78, 0x6cb24, 0x6cbec, 0x713bc, 0x71efc, 0x725dc, 0x8c95c, 0x8eff8, 0x946e4, 0xabaa4, 0xb8dac
+ * callees: none
+ */
+
+// attributes: thunk
+unsigned __int64 __fastcall j___aeabi_uldivmod(unsigned __int64 a1, unsigned __int64 a2)
+{
+  return a1 / a2;
+}

@@ -1,0 +1,20 @@
+/*
+ * func-name: sub_3893E4
+ * func-address: 0x3893e4
+ * export-type: decompile
+ * callers: 0x275d6c, 0x35aae4, 0x35b194, 0x36ae2c, 0x36b42c, 0x383d40, 0x383fa0, 0x383fe8, 0x38464c, 0x3846ac, 0x38476c, 0x3847e0, 0x384d78, 0x384e10, 0x384fb0, 0x385034, 0x385228, 0x3852d0, 0x385488, 0x385508, 0x385770, 0x386064, 0x3860c4, 0x3860f8, 0x386268, 0x386444, 0x38677c, 0x3869cc, 0x386a14, 0x387014, 0x387074, 0x387130, 0x38719c, 0x387738, 0x3877d0, 0x38795c, 0x3879dc, 0x387bdc, 0x387c84, 0x387e30, 0x387eb0, 0x388114, 0x388a08, 0x388a68, 0x388a9c, 0x388c08, 0x388ddc
+ * callees: 0x38740c, 0x388f90, 0x39144c, 0x39a6e4, 0x3a07f0
+ */
+
+void __fastcall __noreturn sub_3893E4(char *a1)
+{
+  void *exception; // r5
+  _BYTE v3[4]; // [sp+4h] [bp-24h] BYREF
+  void *v4[7]; // [sp+Ch] [bp-1Ch] BYREF
+
+  exception = _cxa_allocate_exception(8u);
+  sub_388F90(v4, a1, (int)v3);
+  sub_3A07F0(exception, v4);
+  sub_38740C((unsigned int *)v4[0] - 3);
+  _cxa_throw(exception, (struct type_info *)&`typeinfo for'std::out_of_range, (void (*)(void *))sub_3A052C);
+}

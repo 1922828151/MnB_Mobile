@@ -1,0 +1,15 @@
+/*
+ * func-name: _ZN5Agent28set_item_0_item_flags_clientERKi
+ * func-address: 0xa7320
+ * export-type: decompile
+ * callers: 0xc6864
+ * callees: 0xa7344
+ */
+
+int __fastcall Agent::set_item_0_item_flags_client(Agent *this, const int *a2)
+{
+  int v3; // [sp+4h] [bp-Ch] BYREF
+
+  v3 = 0;
+  return Agent::set_item_flags_aux(this, &v3, a2);
+}

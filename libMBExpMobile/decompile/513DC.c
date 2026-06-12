@@ -1,0 +1,13 @@
+/*
+ * func-name: memset
+ * func-address: 0x513dc
+ * export-type: decompile
+ * callers: 0x339ae8, 0x339b04, 0x33a2ec, 0x33d634, 0x33d8dc, 0x345e56, 0x34850c, 0x34d480, 0x34de24, 0x3518d8, 0x36bca4, 0x36cd00, 0x386840, 0x3872fc, 0x387888, 0x388370, 0x39a6e4, 0x39a878, 0x3a0108, 0x3a01b4
+ * callees: none
+ */
+
+// attributes: thunk
+void *memset(void *s, int c, size_t n)
+{
+  return __imp_memset(s, c, n);
+}

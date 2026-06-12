@@ -1,0 +1,58 @@
+/*
+ * func-name: _ZN9rglStringaSEPKc
+ * func-address: 0x20e1a0
+ * export-type: decompile
+ * callers: 0x76c70, 0xa2378, 0xb26a0, 0xb2d00, 0xb7998, 0xc12f0, 0xc9668, 0xc9ef4, 0xe0730, 0xe6180, 0xeeba0, 0xef92c, 0xf0190, 0xf09f8, 0x11abb0, 0x11adac, 0x122c38, 0x12a20c, 0x12b1bc, 0x12e258, 0x12e458, 0x12f06c, 0x13d6f0, 0x140210, 0x140e04, 0x1420f8, 0x143870, 0x1446b0, 0x14819c, 0x1487ec, 0x1543cc, 0x1555e0, 0x19c450, 0x19fd80, 0x1ae830, 0x1b1dbc, 0x1d7d80, 0x1f42e4, 0x1f49a4, 0x1f6a64, 0x1ff148, 0x1ff370, 0x20d1cc, 0x20d7d8, 0x213d44, 0x213f84, 0x2147d4, 0x214ae0, 0x215e18, 0x21da90, 0x2230f0, 0x22d038, 0x232c68, 0x23fb60, 0x248c64, 0x248e60, 0x24a1c4, 0x2505ac, 0x251540, 0x2529c8, 0x2561d4, 0x256f38, 0x25a1a4, 0x25b4c4, 0x25b768, 0x25bfa0, 0x25c1d0, 0x260014, 0x261528, 0x261684, 0x26adb0, 0x26af54, 0x26bc44, 0x26c880, 0x2816d0, 0x28c008, 0x28dfd4, 0x28e84c, 0x28f9e8, 0x2900d0, 0x2985ac, 0x29aa38, 0x29b31c, 0x29e7a8, 0x29ecb4, 0x2b54ac, 0x2c3f78, 0x2caed8, 0x2dd4ec, 0x2dd700, 0x2e7d88, 0x2f2cd4, 0x2f5914, 0x301860, 0x309db8, 0x30a700, 0x30ace8, 0x30c74c, 0x30e76c, 0x313a68, 0x3169d8, 0x317bfc, 0x318278, 0x31daa0, 0x31daec, 0x31fe68, 0x33009c, 0x337bc8
+ * callees: 0x51058, 0x51b44, 0x51c7c, 0x51dfc
+ */
+
+int __fastcall rglString::operator=(_DWORD *a1, char *s)
+{
+  size_t v4; // r0
+  size_t v5; // r5
+  unsigned int v6; // r1
+  unsigned int v7; // r0
+  unsigned int v8; // r1
+  size_t v9; // r6
+  _BYTE *v10; // r7
+  _DWORD *v11; // r0
+  int v12; // r0
+  int result; // r0
+
+  v4 = strlen(s);
+  v5 = v4;
+  if ( v4 )
+  {
+    v6 = a1[2];
+    v7 = v4 + 1;
+    if ( v6 >= v5 + 1 )
+    {
+      v10 = (_BYTE *)a1[1];
+    }
+    else
+    {
+      v8 = v6 + 128;
+      if ( (unsigned int)(float)((float)(int)a1[2] + (float)(int)a1[2]) > v8 )
+        v8 = (unsigned int)(float)((float)(int)a1[2] + (float)(int)a1[2]);
+      if ( v8 <= v7 )
+        v8 = v5 + 1;
+      v9 = (-v8 & 7) + v8;
+      v10 = malloc(v9);
+      v11 = (_DWORD *)a1[1];
+      if ( v11 != a1 + 4 )
+        free(v11);
+      a1[1] = v10;
+      a1[2] = v9;
+      a1[3] = 0;
+      *v10 = 0;
+    }
+    qmemcpy(v10, s, v5);
+  }
+  a1[3] = v5;
+  v12 = a1[1];
+  if ( v12 )
+    *(_BYTE *)(v12 + v5) = 0;
+  result = 0;
+  *a1 = 0;
+  return result;
+}

@@ -1,0 +1,24 @@
+/*
+ * func-name: _ZN9MPL_eventC2Ev
+ * func-address: 0x141060
+ * export-type: decompile
+ * callers: 0x593a8, 0x6c8b0, 0x6ce50, 0x6cf80, 0x6d0f4, 0x6d554, 0x79104, 0x7bb98, 0x843a8, 0x8c3c0, 0x93884, 0x970e8, 0x97dec, 0x9e040, 0x9e7ec, 0xa2378, 0xa910c, 0xb3b28, 0xc20e4, 0xc89a8, 0xcf268, 0xd15e4, 0xedf44, 0xf3038, 0xf3898, 0xfa740, 0x10198c, 0x122240, 0x122c38, 0x140a94, 0x140c9c, 0x143870, 0x1446b0, 0x1555e0, 0x1b0828, 0x221b38, 0x2222ac, 0x2230f0, 0x2276a0, 0x229804, 0x229ea0, 0x22a2e0, 0x22b298, 0x22b4ac, 0x22be64, 0x2a5000, 0x2c3f78, 0x2caed8
+ * callees: none
+ */
+
+void __fastcall MPL_event::MPL_event(MPL_event *this)
+{
+  int v1; // r3
+
+  *((_DWORD *)this + 131) = 0;
+  *((_DWORD *)this + 3) = 0;
+  *((_DWORD *)this + 132) = 0;
+  *((_DWORD *)this + 137) = -1074790400;
+  *((_DWORD *)this + 136) = 0;
+  *(_QWORD *)((char *)this + 532) = 0;
+  *((_DWORD *)this + 135) = 0;
+  v1 = dword_3D9960;
+  *((_DWORD *)this + 1) = 0;
+  *(_DWORD *)this = v1;
+  ++dword_3D9960;
+}

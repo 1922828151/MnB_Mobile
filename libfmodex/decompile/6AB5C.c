@@ -1,0 +1,12 @@
+/*
+ * func-name: sub_6AB5C
+ * func-address: 0x6ab5c
+ * export-type: decompile
+ * callers: 0xb9e6c, 0xb9ef0, 0xbb110, 0xbb718, 0xbb7c0, 0xbce48, 0xbce78, 0xbd51c, 0xbd5c4, 0xbe35c, 0xbe608, 0xc0094, 0xc0174, 0xc047c, 0xc0524, 0xc0598, 0xc05c4, 0xc0b20, 0xc1890, 0xc2104, 0xc3560, 0xc3878
+ * callees: none
+ */
+
+int __fastcall sub_6AB5C(int a1, int a2)
+{
+  return sub_A87E0(*(_DWORD *)&byte_4[(_DWORD)_data_start], a2, "../src/fmod_codec_oggvorbis.cpp", 81);
+}

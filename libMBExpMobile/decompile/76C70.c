@@ -1,0 +1,59 @@
+/*
+ * func-name: _ZN16Language_Manager8get_textERK9rglString
+ * func-address: 0x76c70
+ * export-type: decompile
+ * callers: 0x766c0, 0x839bc, 0x8c3c0, 0x97dec, 0xa12c4, 0xa2378, 0xa4c10, 0xb7998, 0xc8b9c, 0xc9204, 0xeeba0, 0xf6120, 0xf8ac0, 0xfa740, 0x122c38, 0x128f78, 0x12ac18, 0x12b1bc, 0x12f06c, 0x131d24, 0x132384, 0x1328a4, 0x132dac, 0x1331f8, 0x1555e0, 0x19c450, 0x19fd80, 0x1a3564, 0x1a376c, 0x1a3938, 0x1a3a9c, 0x1a3c00, 0x1a3d60, 0x1a5e64, 0x1a6020, 0x1a61dc, 0x1a950c, 0x1b1dbc, 0x1b3024, 0x1b6534, 0x1b66a4, 0x21e67c, 0x229ea0, 0x22a2e0, 0x24f238, 0x260014, 0x26af54, 0x26baf4, 0x26c880, 0x26fe58, 0x2760dc, 0x277d9c, 0x27c070, 0x27f06c, 0x2816d0, 0x28c008, 0x28dfd4, 0x28e84c, 0x299cd0, 0x29aa38, 0x29b31c, 0x29b818, 0x29e9a4, 0x29ebd4, 0x29f534, 0x2a5000, 0x2a7320, 0x2a78b8, 0x2a9a18, 0x2af590, 0x2af904, 0x2b54ac, 0x2bc66c, 0x2bd764, 0x2beab8, 0x2c3f78, 0x2d3970, 0x2dccc4, 0x2dd700, 0x2e54a8, 0x2e5cf4, 0x2e6790, 0x2e7924, 0x2e7ee4, 0x2e8180, 0x2eb778, 0x2ee8ec, 0x2f2cd4, 0x2f450c, 0x2f4634, 0x2f5914, 0x2f78c8, 0x2f931c, 0x2fad9c, 0x2ff8b8, 0x3010c0, 0x3031e8, 0x304890, 0x305994, 0x305e50, 0x3062dc, 0x30887c, 0x308d3c, 0x309db8, 0x30c74c, 0x318278, 0x318fdc, 0x31b624, 0x31d234, 0x31daec, 0x31fe68, 0x323778, 0x325d90, 0x32ac88, 0x32cb18, 0x33009c, 0x3331c8
+ * callees: 0x20e07c, 0x20e1a0, 0x20e318, 0x20e70c
+ */
+
+char *__fastcall Language_Manager::get_text(Language_Manager *this, const rglString *a2)
+{
+  int v4; // r7
+  unsigned int v5; // r5
+  unsigned int v6; // r6
+  unsigned __int8 *v7; // r0
+  int v8; // r9
+  int v9; // r0
+  int *v10; // r5
+  int v11; // r6
+  int v12; // r10
+  char *v13; // r5
+
+  v4 = 0;
+  v5 = 0;
+  if ( *((_DWORD *)a2 + 3) )
+  {
+    v6 = 0;
+    v5 = 0;
+    do
+    {
+      v7 = (unsigned __int8 *)rglString::operator[](a2, v6++);
+      v5 = (*v7 + 59 * v5) % 0xDF3;
+    }
+    while ( v6 < *((_DWORD *)a2 + 3) );
+  }
+  v8 = 3 * v5;
+  v10 = (int *)((char *)this + 12 * v5);
+  v9 = *v10;
+  if ( v10[1] - *v10 <= 0 )
+  {
+LABEL_9:
+    v13 = (char *)this + 128556;
+    rglString::operator=((int)this + 128556, "STR NOT FOUND: ");
+    rglString::append((Language_Manager *)((char *)this + 128556), a2);
+  }
+  else
+  {
+    v11 = 0;
+    v12 = 954437177 * ((v10[1] - *v10) >> 4);
+    while ( rglString::same_as((rglString *)(v9 + v4), a2) != 1 )
+    {
+      if ( ++v11 >= v12 )
+        goto LABEL_9;
+      v9 = *v10;
+      v4 += 144;
+    }
+    return (char *)(*((_DWORD *)this + v8 + 10713) + v4);
+  }
+  return v13;
+}
